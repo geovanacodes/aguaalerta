@@ -31,14 +31,4 @@ O IndexedDB guarda relatos, fotos e histórico de alertas. O localStorage guarda
 
 A tela inicial consulta a API pública do [Open-Meteo](https://open-meteo.com/en/docs) para mostrar temperatura e precipitação do intervalo atual em São Paulo. A consulta utiliza coordenadas fixas da cidade, sem compartilhar a geolocalização adicionada a um relato. A previsão e o nível de risco do cenário são fictícios e independentes da API.
 
-## Publicar no GitHub Pages
 
-1. Crie um repositório no GitHub e envie o **conteúdo** desta pasta para a raiz da branch `main`.
-2. Abra **Settings → Pages**, selecione **Deploy from a branch** e escolha `main` / `(root)`.
-3. Abra a URL publicada pelo GitHub. As seis telas usam rotas com hash, como `#mapa` e `#defesa`.
-
-[Documentação do GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
-
-## Escopo da demonstração
-
-Os níveis de risco, as leituras dos sensores, o abrigo, a rota e os disparos são exemplos do protótipo. A interface usa armazenamento local e simula os canais de alerta. Uma implantação real exigiria backend, autenticação de agentes, sincronização de relatos, integração com sensores e mensageria, validação das rotas e do modelo de risco.
