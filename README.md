@@ -4,6 +4,9 @@ Protótipo web de alerta de enchentes por rua, desenvolvido na Global Solution F
 
 O projeto reúne a visão do morador e a da Defesa Civil para demonstrar o fluxo entre a revisão de um alerta, a consulta do mapa, o registro de uma ocorrência e a preparação do plano familiar.
 
+**[Acessar a demo do AguaAlerta](https://geovanacodes.github.io/aguaalerta/)**
+
+
 ## Executar localmente
 
 Com o Python 3 instalado, abra o terminal na pasta do projeto e execute:
