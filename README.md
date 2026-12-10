@@ -1,6 +1,6 @@
 # AguaAlerta
 
-Protótipo web de alerta de enchentes por rua, desenvolvido na Global Solution FIAP · CitizenTech por Geovana Araujo e Julia Lima Santos.
+Protótipo web de alerta de enchentes por rua, desenvolvido na Global Solution FIAP · CitizenTech 
 
 O projeto reúne a visão do morador e a da Defesa Civil para demonstrar o fluxo entre a revisão de um alerta, a consulta do mapa, o registro de uma ocorrência e a preparação do plano familiar.
 
@@ -12,7 +12,7 @@ Com o Python 3 instalado, abra o terminal na pasta do projeto e execute:
 python -m http.server 8080
 ```
 
-Acesse [localhost:8080](http://localhost:8080). O projeto utiliza HTML, CSS e JavaScript puro e dispensa instalação de dependências. A abertura direta do HTML como arquivo não habilita o carregamento dos módulos e o modo offline.
+O projeto utiliza HTML, CSS e JavaScript puro e dispensa instalação de dependências. A abertura direta do HTML como arquivo não habilita o carregamento dos módulos e o modo offline.
 
 ## O que testar
 
